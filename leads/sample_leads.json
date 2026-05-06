@@ -1,0 +1,43 @@
+[
+  {
+    "id": "lead_hot_001",
+    "name": "Maya Chen",
+    "email": "maya@acmeanalytics.com",
+    "company": "Acme Analytics",
+    "website": "https://example.com",
+    "role": "VP Marketing",
+    "source": "contact_form",
+    "message": "Hi — we’re a B2B SaaS (~120 employees). Looking for help scaling paid + SEO. Budget is $15–25k/mo, ideally start in the next 2-3 weeks. Can we talk this week?"
+  },
+  {
+    "id": "lead_warm_002",
+    "name": "Jordan Patel",
+    "email": "jordan@gmail.com",
+    "company": "Patel Home Services",
+    "website": "",
+    "role": "Owner",
+    "source": "google_ads",
+    "message": "We want more leads from Google. Not sure on budget yet. Can you send pricing and what you do?"
+  },
+  {
+    "id": "lead_cold_003",
+    "name": "Alex Rivera",
+    "email": "alex@university.edu",
+    "company": "",
+    "website": "",
+    "role": "Student",
+    "source": "contact_form",
+    "message": "Hey, I’m a student and I’m looking for an internship. Are you hiring? I attached my resume."
+  },
+  {
+    "id": "lead_spam_004",
+    "name": "K",
+    "email": "k@k.co",
+    "company": "K",
+    "website": "http://spam.example",
+    "role": "",
+    "source": "contact_form",
+    "message": "Best SEO service!!! 1000 backlinks for $9.99. Click here: http://bit.ly/xyz"
+  }
+]
+
